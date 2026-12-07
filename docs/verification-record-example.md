@@ -1,6 +1,6 @@
 # 確認記録の記入例
 
-[確認記録テンプレート](./verification-record.md) の使い方を示す記入例です。[初学者向けサーバー構築・運用ガイド](./server-engineer-guide.md) の「30分の安全な演習」1・2を、実際にコマンドを実行して記録したものです。
+[確認記録テンプレート](./verification-record.md) の使い方を示す記入例です。[初学者向けITサポート・サーバー基礎ガイド](./server-engineer-guide.md) の「30分の安全な演習」1・2を、実際にコマンドを実行して記録したものです。
 
 > [!NOTE]
 > この記入例は、開発・ドキュメント整備に使っているLinuxコンテナ環境（Ubuntu 24.04、`systemd` や `ip` / `ss` コマンドが入っていない最小構成）で実行した結果です。個人のLinux仮想マシンとは構成が異なるため、`hostnamectl` や `ip` の代わりに使える環境で実行できたコマンドに置き換えています。自分の学習用環境で演習を行うときは、ガイド記載のコマンドをそのまま使ってください。
@@ -116,7 +116,7 @@ connect_ex after stop (nonzero=closed): 111
 
 - 状態：`PASS`
 - 根拠：起動後は `HTTP/1.0 200 OK` とポート接続成功（`connect_ex` = 0）、停止後は接続失敗（`curl` 終了コード7、`connect_ex` = 111 = Connection refused）を確認した。想定どおりの挙動。
-- 未確認：この環境には `systemctl` はあるが `ip` / `ss` / `netstat` が無く、[初学者向けサーバー構築・運用ガイド](./server-engineer-guide.md) 記載のコマンドと完全には一致しない。自分のLinux仮想マシンでの再実施は未実施（`NOT RUN`）。
+- 未確認：この環境には `systemctl` はあるが `ip` / `ss` / `netstat` が無く、[初学者向けITサポート・サーバー基礎ガイド](./server-engineer-guide.md) 記載のコマンドと完全には一致しない。自分のLinux仮想マシンでの再実施は未実施（`NOT RUN`）。
 
 ## 障害と切り分け
 

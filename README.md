@@ -37,7 +37,7 @@ Pulse・掲示板・企業サイトの旧独立リポジトリは非公開です
 
 - [全作品の機能・コードの読み方・実行方法](docs/project-reference.md)
 - [デスクトップ2作品の操作確認手順](docs/demo-flow.md)
-- [学習用サーバーガイド](docs/server-engineer-guide.md)・[Python用語](docs/python-keywords.md)・[PHP用語](docs/php-keywords.md)
+- [ITサポート・サーバー基礎ガイド](docs/server-engineer-guide.md)・[Python用語](docs/python-keywords.md)・[PHP用語](docs/php-keywords.md)
 
 ## 👤 プロフィール
 
