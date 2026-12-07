@@ -167,7 +167,7 @@ README や作品解説には、キーワード集にまだ載っていない言�
    - macOS / Linux: VirtualBoxやUTMなどで作るLinux仮想マシン
    - クラウドの無料枠・試用枠のLinux仮想マシン（利用条件は各サービスの案内に従ってください）
 
-   ローカルの `python3 -m http.server` を使う演習（[初学者向けサーバー構築・運用ガイド](server-engineer-guide.md) 内）は、上記のLinux環境がなくてもPython 3が動くPC・Macだけで試せます。
+   ローカルの `python3 -m http.server` を使う演習（[初学者向けITサポート・サーバー基礎ガイド](server-engineer-guide.md) 内）は、上記のLinux環境がなくてもPython 3が動くPC・Macだけで試せます。
 
 ---
 

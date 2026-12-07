@@ -388,6 +388,6 @@ cat check_services_result.txt
 
 ## 次の学習
 
-- [初学者向けサーバー構築・運用ガイド](./server-engineer-guide.md)
+- [初学者向けITサポート・サーバー基礎ガイド](./server-engineer-guide.md)
 - [PHPキーワード集](./php-keywords.md)
 - [確認記録テンプレート](./verification-record.md)

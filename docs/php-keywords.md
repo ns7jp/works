@@ -478,5 +478,5 @@ php -l check_services.php
 ## 次の学習
 
 - [Pythonキーワード集](./python-keywords.md)
-- [初学者向けサーバー構築・運用ガイド](./server-engineer-guide.md)
+- [初学者向けITサポート・サーバー基礎ガイド](./server-engineer-guide.md)
 - [確認記録テンプレート](./verification-record.md)
